@@ -26,7 +26,7 @@ app.get("/get-token", (req, res) => {
 
   const options = { expiresIn: "10m", algorithm: "HS256" };
 
-  const { roomId, peerId } = req.body;
+  const { roomId, peerId } = req.query;
 
   let payload = {
     apikey: API_KEY,
